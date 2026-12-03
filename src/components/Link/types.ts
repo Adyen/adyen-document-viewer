@@ -1,4 +1,4 @@
-import { h } from 'preact';
+import { MouseEventHandler } from 'preact';
 
 export default interface LinkProps {
   href: string; // Required - links with no `href` are not accessible
@@ -6,5 +6,5 @@ export default interface LinkProps {
 
   inheritStyles?: boolean;
   underline?: boolean;
-  onClick?: h.JSX.MouseEventHandler<HTMLAnchorElement>;
+  onClick?: MouseEventHandler<HTMLAnchorElement>;
 }

@@ -11,7 +11,7 @@ module.exports = {
       }
 
       // Clean-up yaml
-      exec('pnpm prettier:fix pnpm-lock.yaml');
+      exec('pnpm exec prettier --config ./prettier.config.js --write pnpm-lock.yaml');
 
       return pnpmLock;
     },
