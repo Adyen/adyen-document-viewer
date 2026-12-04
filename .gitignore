@@ -4,6 +4,7 @@ node_modules
 dist
 adyen-document-viewer.iml
 package-lock.json
+.vitest/
 
 # Playwright
 test-results/

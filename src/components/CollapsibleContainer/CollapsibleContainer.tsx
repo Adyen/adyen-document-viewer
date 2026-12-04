@@ -21,7 +21,7 @@ export default function CollapsibleContainer({
       className="adv-collapsible-container"
       aria-hidden={collapsed}
       ref={collapsibleContainerEl}
-      style={{ height }}
+      style={{ height: height === undefined ? undefined : `${height}px` }}
     >
       {children}
     </div>
